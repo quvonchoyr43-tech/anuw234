@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="anuw2"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-05 03:48:49 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTEyLTA1OzAzOjE2OjQ2IFBNOzI5MDY="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTEyLTA1OzAzOjQ4OjQ5IFBNOzE7MzAyMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ball" type="Integer" array="False" size=""/>
+            <do expression="ball &lt;0 or ball&gt;100">
+                <output expression="&quot;ballni kiriting (0-100):&quot;" newline="True"/>
+                <input variable="ball"/>
+            </do>
+            <output expression="&quot;Qabul qilindi:&quot; &amp;ball" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

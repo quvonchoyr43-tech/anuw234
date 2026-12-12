@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="quvonchoy 12"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-28 04:05:40 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTExLTI4OzAzOjU1OjA2IFBNOzI5MDk="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTExLTI4OzA0OjA1OjQwIFBNOzE7MzAxMQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ism" type="String" array="False" size=""/>
+            <declare name="yosh" type="Real" array="False" size=""/>
+            <declare name="kirishRuxsat" type="Boolean" array="False" size=""/>
+            <output expression="&quot;Ismingiz&quot;" newline="True"/>
+            <input variable="ism"/>
+            <output expression="&quot;yoshingiz&quot;" newline="True"/>
+            <input variable="yosh"/>
+            <assign variable="kirishRuxsat" expression="yosh&gt;=16"/>
+            <if expression="yosh&gt;=16">
+                <then>
+                    <output expression="&quot;Siz kirishingiz mumkin&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Siz kirishingiz mumkin emas&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

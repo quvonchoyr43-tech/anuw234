@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="masala_07- N ta sonning o'rtacha arifmetigini hisoblash"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 04:07:13 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTEyLTEwOzAzOjU2OjA4IFBNOzI5MDQ="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTEyLTEwOzA0OjA3OjEzIFBNOzE7MzAwNQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, son, soni" type="Integer" array="False" size=""/>
+            <declare name="s, ortacha" type="Real" array="False" size=""/>
+            <output expression="&quot;Nechta son kiritasiz?&quot;" newline="True"/>
+            <input variable="n"/>
+            <assign variable="s" expression="0"/>
+            <assign variable="soni" expression="0"/>
+            <while expression="soni&lt; n">
+                <output expression="&quot;Sonni kiriting:&quot;" newline="True"/>
+                <input variable="son"/>
+                <assign variable="s" expression="s+son"/>
+                <assign variable="soni" expression="soni+1"/>
+            </while>
+            <assign variable="ortacha" expression="s/n"/>
+            <output expression="&quot;O'rtacha:&quot;&amp; ortacha" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

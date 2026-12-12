@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="masala_04-kiritilgan sonning ko'paytirish jadvali"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 03:36:57 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTEyLTEwOzAzOjMxOjAyIFBNOzI4OTE="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtSzk2RTRORTsyMDI2LTEyLTEwOzAzOjM2OjU3IFBNOzE7MzAxNA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i" type="Integer" array="False" size=""/>
+            <output expression="&quot;Qaysi sonning jadvali kerak?&quot;" newline="True"/>
+            <input variable="n"/>
+            <for variable="i" start="1" end="n" direction="inc" step="10">
+                <output expression="n&amp; &quot; x &quot;&amp;i&amp;&quot;-&quot;&amp;(n*i)" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
